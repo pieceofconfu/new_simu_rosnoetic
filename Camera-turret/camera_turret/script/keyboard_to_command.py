@@ -55,4 +55,3 @@ def keyboard_to_command():
 
 if __name__ == "__main__":
     keyboard_to_command()
-
