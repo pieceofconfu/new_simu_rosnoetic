@@ -3,7 +3,7 @@ I uploaded the catkin's src folder which is ready for the start.
 
 For your primary catkin folder's not crash, install this src folder to other catkin directory. 
 
-make catkin_make. 
+make catkin_make
 
 Install dependencies and it is ready to use (still have some problems to solve).
 
